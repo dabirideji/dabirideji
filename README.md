@@ -174,9 +174,9 @@ Most of my work lives in private client repositories, so these numbers come from
 <!-- STATS:START -->
 | Contributions since 2022 | Last 12 months | Active days (12 mo) | Longest streak |
 |:---:|:---:|:---:|:---:|
-| **13,581** | **7,454** | **340** | **94 days** |
+| **13,631** | **7,478** | **340** | **94 days** |
 
-<sub>Auto-refreshed 2026-12-22 (UTC) by a GitHub Action in this repo.</sub>
+<sub>Auto-refreshed 2026-12-23 (UTC) by a GitHub Action in this repo.</sub>
 <!-- STATS:END -->
 
 <p align="center">
